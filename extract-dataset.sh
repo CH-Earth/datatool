@@ -773,8 +773,8 @@ case "${dataset,,}" in
     call_processing_func "$recipePath/eccc-rdrs/rdrs.sh" "6months"
     ;;
 
-  # ECCC CaSR
-  "casr" | "casrv3.1")
+  # ECCC RDRS
+  "casr" | "casrv3.1" | "casrv3.2")
     call_processing_func "$recipePath/eccc-casr/casr.sh" "3months"
     ;;
 
