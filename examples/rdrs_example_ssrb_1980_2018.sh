@@ -30,15 +30,16 @@ cd ..
 echo "The current directory is: $(pwd)"
 
 # chunking done on an 'annual' basis
-./extract-dataset.sh  --dataset=RDRS \
-  --dataset-dir="/project/rpp-kshook/Model_Output/RDRSv2.1" \
-  --output-dir="$HOME/scratch/rdrs_output/" \
+./extract-dataset.sh  --dataset=CaSR \
+  --dataset-dir="/home/scar700/data/ppp6/CaSRv3.1/postproc_casr4caspar_20250416/link2out4pilot_netcdf" \
+  --output-dir="$HOME/scratch/casr31_output/" \
   --start-date="1980-01-01" \
   --end-date="2018-12-30" \
   --lat-lims=49,54  \
   --lon-lims=-120,-98 \
-  --variable="RDRS_v2.1_P_P0_SFC,RDRS_v2.1_P_HU_1.5m,RDRS_v2.1_P_TT_1.5m,RDRS_v2.1_P_UVC_10m,RDRS_v2.1_A_PR0_SFC,RDRS_v2.1_P_FB_SFC,RDRS_v2.1_P_FI_SFC" \
-  --prefix="rdrsv2.1_" \
-  --email="youremail@company.ca" \
+  --variable="CaSR_v3.1_P_TT_1.5m,CaSR_v3.1_A_PR0_SFC" \
+  --prefix="casrv3.1_" \
+  --cluster="./etc/clusters/eccc_science.json"
+  --email="joel.trubilowicz@ec.gc.ca" \
   -j;
 
