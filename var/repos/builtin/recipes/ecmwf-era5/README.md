@@ -48,7 +48,7 @@ In most hydrological modelling applications, usually 7 variables are needed deta
 |specific humidity @10m|spechum            |q                 |133         |kg/kg|huss             |                    |
 |air temperature@10m   |airtemp            |t                 |130         |k    |tas              |                    |
 |wind speed @10m       |windspd            |u,v               |131,132     |m/s  |wspd             |WIND=SQRT(u<sup>2</sup>+v<sup>2</sup>)|
-|precipitation         |pptrate            |mtpr              |235055      |mm/hr|                 |mean total precipitation rate|
+|precipitation         |pptrate            |mtpr              |235055      |kg m-2 s-1|                 |mean total precipitation rate; for water, 1 kg m-2 s-1 is equivalent to 1 mm s-1|
 |short wave radiation  |SWRadAtm           |msdwswrf          |235035      |W m-2|rsds             |                    |
 |long wave radiation   |LWRadAtm           |msdwlwrd          |235036      |W m-2|rlds             |                    |
 

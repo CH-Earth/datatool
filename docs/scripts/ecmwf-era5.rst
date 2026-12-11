@@ -75,8 +75,8 @@ Short Description on ``ERA5`` Variables
 ---------------------------------------
 
 In most hydrological modelling applications, usually 7 variables are
-needed detailed as following: 1) specific humidity at 2 meters, 2)
-surface pressure, 3) air temperature at 2 meters, 4) wind speed at 10
+needed detailed as following: 1) specific humidity at 10 meters, 2)
+surface pressure, 3) air temperature at 10 meters, 4) wind speed at 10
 meters, 5) precipitation, 6) downward short wave radiation, and 7)
 downward long wave radiation. These variables are available through the
 current ``ERA5`` dataset and their details are described in the table
@@ -99,14 +99,14 @@ below:
      - Pa
      - ps
      -
-   * - specific humidity @2m
+   * - specific humidity @10m
      - ``spechum``
      - q
      - 133
      - kg/kg
      - huss
      -
-   * - air temperature
+   * - air temperature @10m
      - ``airtemp``
      - t
      - 130
@@ -124,9 +124,9 @@ below:
      - ``pptrate``
      - mtpr
      - 235055
-     - mm/hr
+     - kg m-2 s-1
      -
-     - mean total precipitation rate
+     - mean total precipitation rate; for water, 1 kg m-2 s-1 is equivalent to 1 mm s-1
    * - short wave radiation
      - ``SWRadAtm``
      - msdwswrf
